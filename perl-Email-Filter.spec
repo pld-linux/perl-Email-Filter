@@ -8,7 +8,7 @@ Summary:	Email::Filter - library for creating easy email filters
 Summary(pl.UTF-8):	Email::Filter - biblioteka do tworzenia prostych filtrów dla poczty
 Name:		perl-Email-Filter
 Version:	1.034
-Release:	1
+Release:	2
 License:	BSD, Artistic or GPL
 Group:		Development/Languages/Perl
 Source0:	http://www.cpan.org/modules/by-module/%{pdir}/%{pdir}-%{pnam}-%{version}.tar.gz
